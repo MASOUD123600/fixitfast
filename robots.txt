@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://masoud123600.github.io/fixitfast/sitemap.xml
